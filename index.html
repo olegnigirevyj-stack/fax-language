@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAX Programming Language</title>
+    <style>
+        body {
+            background-color: #0d0d0d;
+            color: #00ff66;
+            font-family: 'Courier New', Courier, monospace;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        header {
+            text-align: center;
+            padding: 50px 20px;
+            border-bottom: 2px dashed #00ff66;
+            width: 80%;
+        }
+        h1 {
+            font-size: 3rem;
+            text-shadow: 0 0 10px #00ff66;
+            margin: 0;
+        }
+        .subtitle {
+            color: #888;
+            margin-top: 10px;
+        }
+        .container {
+            width: 80%;
+            max-width: 900px;
+            padding: 40px 20px;
+        }
+        .btn-download {
+            display: inline-block;
+            background-color: transparent;
+            color: #00ff66;
+            border: 2px solid #00ff66;
+            padding: 15px 30px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            text-decoration: none;
+            text-transform: uppercase;
+            box-shadow: 0 0 15px rgba(0, 255, 102, 0.3);
+            transition: all 0.3s ease;
+            cursor: pointer;
+            margin: 30px 0;
+        }
+        .btn-download:hover {
+            background-color: #00ff66;
+            color: #0d0d0d;
+            box-shadow: 0 0 25px #00ff66;
+        }
+        .code-box {
+            background-color: #1a1a1a;
+            border-left: 5px solid #00ff66;
+            padding: 20px;
+            overflow-x: auto;
+            font-size: 1rem;
+            color: #fff;
+            margin: 20px 0;
+        }
+        .keyword { color: #00ff66; font-weight: bold; }
+        .string { color: #ffcc00; }
+        footer {
+            margin-top: 50px;
+            padding: 20px;
+            color: #444;
+            font-size: 0.8rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>🧬 ЯЗЫК ПРОГРАММИРОВАНИЯ FAX 🧬</h1>
+        <p class="subtitle">Умный, быстрый и Тьюринг-полный интерпретатор нового поколения</p>
+        
+        <a href="fax_interpreter.exe" download class="btn-download">⚡ СКАЧАТЬ FAX ENGINE (.EXE) ⚡</a>
+    </header>
+
+    <div class="container">
+        <h2>Почему FAX?</h2>
+        <p>Язык программирования <strong>FAX</strong> разработан для максимальной автоматизации логических процессов. Он предлагает лаконичный синтаксис, независимость от сторонних библиотек и встроенную поддержку ветвления данных и циклов.</p>
+
+        <h2>Документация и Синтаксис</h2>
+        <p>Напишите ваш первый скрипт в файле <code>main.fax</code>:</p>
+
+        <div class="code-box">
+<span class="keyword">out</span> <span class="string">"====================================="</span><br>
+<span class="keyword">out</span> <span class="string">"🤖 СИСТЕМА ИНИЦИАЛИЗИРОВАНА 🤖"</span><br>
+<span class="keyword">out</span> <span class="string">"====================================="</span><br>
+<span class="keyword">out</span> <span class="string">"Введите лимит повторений:"</span><br>
+<span class="keyword">in</span> limit<br><br>
+counter = 1<br><br>
+<span class="keyword">loop</span> counter <= limit<br>
+&nbsp;&nbsp;<span class="keyword">out</span> <span class="string">"Шаг выполнения под номером:"</span><br>
+&nbsp;&nbsp;<span class="keyword">out</span> counter<br>
+&nbsp;&nbsp;counter = counter + 1<br>
+<span class="keyword">end</span>
+        </div>
+
+        <h2>Запуск программ</h2>
+        <p>После скачивания движка, запустите вашу программу через командную строку Windows:</p>
+        <div class="code-box" style="color: #00ff66;">
+            .\fax_interpreter.exe main.fax
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2026 FAX Language Project. Создано Создателем.
+    </footer>
+
+</body>
+</html>
